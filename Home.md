@@ -3,9 +3,11 @@ Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#
 
 ## Add rotational period information when scanning a planet
 **Location:** Speech responder > Body scanned > Edit
+`test
+         aa    bbb `
 
 `
-if event.landable
+{if event.landable
     {set rotation to round(event.rotationperiod / 86400,1)}
     It has a
     {if rotation <= 0.5:
@@ -15,5 +17,5 @@ if event.landable
     |else:
         normal
     }
-    rotational period of {rotation} days.
-`
+    rotational period of {rotation} das.
+}`
