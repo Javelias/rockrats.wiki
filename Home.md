@@ -2,7 +2,7 @@
 Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#eddi-the-elite-dangerous-data-interface)
 
 ## Add rotational period information when scanning a planet
-**Location:** Speech responder > Body scanned > Edit
+**Location:** EDDI > Speech responder > Body scanned > Edit
 
 `{if event.landable
     {set rotation to round(event.rotationperiod / 86400,1)}
@@ -18,8 +18,7 @@ Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#
 }`
 
 ## Automatically ADS when jumping in new system
-**Location:** Speech responder > Body scanned > Edit
-((EDDI jumped))
+**Location:** VA > ((EDDI jumped))
 Begin Integer Compare : [System visits] Equals 1
     Pause 2 seconds
     Execute command, 'ι Use ADS' (and wait until it completes)
