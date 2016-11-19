@@ -1,5 +1,5 @@
 # EDDI Scripts
-https://forums.frontier.co.uk/showthread.php/294579-EDDI-Windows-app-for-immersion-and-more
+Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#eddi-the-elite-dangerous-data-interface)
 
 ## Add rotational period information when scanning a planet
 **Location:** Speech responder > Body scanned
