@@ -21,6 +21,7 @@ Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#
 
 ## Automatically ADS when jumping in new system
 **Location:** VA > ((EDDI jumped))
+```
 Begin Integer Compare : [System visits] Equals 1
     Pause 2 seconds
     Execute command, 'ι Use ADS' (and wait until it completes)
@@ -28,3 +29,4 @@ End Condition
 ι Use ADS
 Click right mouse button and hold for 10 seconds
 the 2 second pause is critical
+```
