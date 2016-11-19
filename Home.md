@@ -1,8 +1,8 @@
-**EDDI Scripts**
+# EDDI Scripts
 
-**Add rotational period information when scanning a planet**
+## Add rotational period information when scanning a planet
 **Location:** Speech responder > Body scanned
-``
+`
 {if event.landable
     {set rotation to round(event.rotationperiod / 86400,1)}
     It has a
@@ -15,4 +15,5 @@
     }
     rotational period of {rotation} days.
 }
-``
+`
+
