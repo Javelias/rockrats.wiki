@@ -7,7 +7,7 @@ Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#
 These planets allow to race the sun in your SRV. Put this after the text _"for landing."_ to detect them easily.
 ```
 {if event.landable
-    {set rotation to round(abs(event.rotationperiod)/86400,2)}
+    {set rotation to round(abs(event.rotationperiod) / 86400,2)}
     It has a
     {if rotation <= 0.5:
         fast
@@ -16,7 +16,12 @@ These planets allow to race the sun in your SRV. Put this after the text _"for l
     |else:
         normal
     }
-    rotational period of {rotation} days.
+    rotational period of {rotation} days
+    {if rotation <= 0.5:
+        which allows you to race the sun in your SRV.
+    |else:
+        .
+    }
 }
 ```
 
