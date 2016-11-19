@@ -1,4 +1,5 @@
 # EDDI Scripts
+https://forums.frontier.co.uk/showthread.php/294579-EDDI-Windows-app-for-immersion-and-more
 
 ## Add rotational period information when scanning a planet
 **Location:** Speech responder > Body scanned
