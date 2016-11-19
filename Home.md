@@ -4,7 +4,7 @@ Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#
 ## Add rotational period information when scanning a planet
 **Location:** EDDI > Speech responder > Body scanned > Edit
 
-These planets allow to race the sun in your SRV. Put this after the text _"for landing."_ to detect them easily.
+Fast planets allow to race the sun in your SRV. Put this after the text _"for landing."_ to detect them easily.
 ```
 {if event.landable:
     {set rotation to round(abs(event.rotationperiod) / 86400,2)}
