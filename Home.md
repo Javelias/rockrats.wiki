@@ -22,12 +22,18 @@ These planets allow to race the sun in your SRV. Put this after the text _"for l
 
 ## Automatically ADS when jumping in new system
 **Location:** VA > ((EDDI jumped))
+
+The 2 second pause is critical.
+
 ```
 Begin Integer Compare : [System visits] Equals 1
     Pause 2 seconds
     Execute command, 'ι Use ADS' (and wait until it completes)
 End Condition
-ι Use ADS
-Click right mouse button and hold for 10 seconds
-the 2 second pause is critical
 ```
+
+**Location:** VA > Use ADS
+```
+Click <keybind> and hold for 10 seconds
+```
+
