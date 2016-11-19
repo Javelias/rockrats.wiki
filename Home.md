@@ -4,7 +4,7 @@ Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#
 ## Add rotational period information when scanning a planet
 **Location:** EDDI > Speech responder > Body scanned > Edit
 
-After the > for landing. part
+Put this after the text "for landing."
 ```
 {if event.landable
     {set rotation to round(abs(event.rotationperiod / 86400,2))}
