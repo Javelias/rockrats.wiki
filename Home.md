@@ -15,4 +15,4 @@ Download EDDI [here](https://github.com/cmdrmcdonald/EliteDangerousDataProvider#
 >         normal
 >     }
 >     rotational period of {rotation} das.
-> }`
+> }
